@@ -1,0 +1,1 @@
+i heard somewhere that high dimensional vectors are almost surely orthogonal, a fact that enables a lot of the machine learning progress of recent years. to investigate this property i wrote this teensy script.
